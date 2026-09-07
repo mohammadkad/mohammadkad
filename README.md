@@ -2,7 +2,7 @@
 
 I’m a software engineer and developer passionate about building efficient and innovative solutions. My core expertise lies in Python and JavaScript, with experience in Delphi for legacy systems. I thrive on solving complex problems using algorithms, metaheuristics, and optimization techniques.
 
-Beyond coding, I’m deeply fascinated by machine learning and deep reinforcement learning, exploring how AI can model and enhance decision-making processes. When I’m not optimizing code or training models, I work on my love for astronomy and photography—capturing the beauty of the cosmos and the world through my lens.
+Beyond coding, I’m deeply fascinated by machine learning and deep reinforcement learning, exploring how AI can model and enhance decision-making processes. When I’m not optimizing code or training models, I work on my love for astronomy and photography—capturing the beauty of the world through my lens.
 
 [![My Skills](https://skillicons.dev/icons?i=py,sklearn,pytorch,js,dotnet,cs,ts,visualstudio,vscode,docker,git,github,raspberrypi,linux,ubuntu&theme=light)](https://skillicons.dev)
 
