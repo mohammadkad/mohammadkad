@@ -8,6 +8,9 @@ Beyond coding, I’m deeply fascinated by machine learning and deep reinforcemen
 
 I blend logic, creativity, and cutting-edge tech! 🚀
 
+### 💰 Donate
+- **Trust Handle:** `mohammadkad@trust`
+
 <!--
 **mohammadkad/mohammadkad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
