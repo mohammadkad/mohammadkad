@@ -8,6 +8,7 @@ Beyond coding, I’m deeply fascinated by machine learning and deep reinforcemen
 
 I blend logic, creativity, and cutting-edge tech! 🚀
 
+#### 🏡 [Home](https://mohammadkad.github.io/)
 #### 💰 [Donation](https://mohammadkad.github.io/Donate.html)
 
 <!--
